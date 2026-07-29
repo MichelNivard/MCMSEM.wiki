@@ -7,6 +7,13 @@ kernel and the new Stationary Dynamic MCMSEM kernel. Read
 [Choosing between contemporaneous and dynamic kernels](2.3-Choosing-a-kernel)
 before selecting `kernel = "contemporaneous"` or `kernel = "dynamic"`.
 
+To impose distribution-based relationships among second through fourth
+moments, see
+[Specifying constrained moments from parametric distributions](2.4-Specifying-constrained-moments-from-parametric-distributions).
+It explains free, fixed, and derived parameters, the different moment
+conventions of both kernels, complete signed-gamma examples, standard errors,
+and diagnostic checks.
+
 ## Publication
 
 For more information on the methodology behind this R-package please refer to the original publication. Also, don't forget to cite the original paper if you use it for your own work.
